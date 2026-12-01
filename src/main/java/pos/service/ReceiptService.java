@@ -7,7 +7,6 @@ import java.util.List;
 
 public class ReceiptService {
     public String generateReceipt(String storeName, List<CartItem> items, int total, int points) {
-        System.out.println("Generating receipt for " + storeName);
         StringBuilder sb = new StringBuilder();
         sb.append("=============================\n");
         sb.append("====== POIN OFF-SALES ======\n");
@@ -32,9 +31,5 @@ public class ReceiptService {
         sb.append("=============================\n");
         sb.append("Terima kasih! Silakan kunjungi kembali.");
         return sb.toString();
-    }
-
-    private String createLine() {
-        return "-----------------------------\n";
     }
 }

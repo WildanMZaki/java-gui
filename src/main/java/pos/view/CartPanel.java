@@ -150,7 +150,6 @@ public class CartPanel extends JPanel {
         }
 
         try {
-            System.out.println("Printing receipt...");
             boolean complete = receiptArea.print();
             if (complete == true) {
                 JOptionPane.showMessageDialog(

@@ -23,7 +23,7 @@ public class MainFrame extends JFrame {
         setMinimumSize(new Dimension(800, 520));
         setLocationRelativeTo(null);
 
-        initMenuBar("POIN Off-Sales");
+        initMenuBar();
 
         productPanel = new ProductPanel();
         cartPanel = new CartPanel();
@@ -44,7 +44,6 @@ public class MainFrame extends JFrame {
                 return;
             }
 
-            System.out.println("Checkout completed, total: " + cart.getTotal());
             String receipt = receiptService.generateReceipt(
                     "Demo Toko",
                     cart.getItems(),
@@ -66,7 +65,7 @@ public class MainFrame extends JFrame {
         getContentPane().add(splitPane, BorderLayout.CENTER);
     }
 
-    private void initMenuBar(String appTitle) {
+    private void initMenuBar() {
         JMenuBar menuBar = new JMenuBar();
 
         JMenu fileMenu = new JMenu("File");

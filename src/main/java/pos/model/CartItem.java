@@ -26,8 +26,6 @@ public class CartItem {
     }
 
     public int getSubtotal() {
-        int unitPrice = product.getPrice();
-        int discount = 0;
-        return unitPrice * quantity;
+        return product.getPrice() * quantity;
     }
 }

@@ -6,10 +6,8 @@ import java.util.List;
 
 public class Cart {
     private final List<CartItem> items = new ArrayList<>();
-    private int totalTransactions = 0;
 
     public void addItem(Product product, int quantity) {
-        System.out.println("Added to cart: " + product.getId() + " qty=" + quantity);
         for (CartItem item : items) {
             if (item.getProduct().getId().equals(product.getId())) {
                 item.addQuantity(quantity);

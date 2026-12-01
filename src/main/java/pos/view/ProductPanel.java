@@ -19,7 +19,6 @@ public class ProductPanel extends JPanel {
     private final JTextField qtyField;
     private final JButton addButton;
     private final List<Product> products;
-    private Product selectedProduct;
     private BiConsumer<Product, Integer> onAddToCartListener;
 
     public ProductPanel() {
@@ -151,7 +150,6 @@ public class ProductPanel extends JPanel {
         }
 
         Product chosenProduct = products.get(selectedRow);
-        System.out.println("Item added: " + chosenProduct.getName() + " x" + quantity);
         if (onAddToCartListener != null) {
             onAddToCartListener.accept(chosenProduct, quantity);
         }
