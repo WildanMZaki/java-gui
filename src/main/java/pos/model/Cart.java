@@ -30,8 +30,7 @@ public class Cart {
     }
 
     public int getPoints() {
-        double points = getTotal() / 1000;
-        return (int) points;
+        return getTotal() / 1000;
     }
 
     public void clear() {

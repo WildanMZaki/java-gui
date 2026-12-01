@@ -7,8 +7,8 @@ import javax.swing.*;
 import java.awt.*;
 
 public class MainFrame extends JFrame {
-    private final Cart cart;
-    private final ReceiptService receiptService;
+    private final transient Cart cart;
+    private final transient ReceiptService receiptService;
     private final ProductPanel productPanel;
     private final CartPanel cartPanel;
 
@@ -18,7 +18,7 @@ public class MainFrame extends JFrame {
         this.cart = new Cart();
         this.receiptService = new ReceiptService();
 
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
         setSize(850, 580);
         setMinimumSize(new Dimension(800, 520));
         setLocationRelativeTo(null);

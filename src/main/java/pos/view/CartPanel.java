@@ -21,7 +21,7 @@ public class CartPanel extends JPanel {
     private final JButton checkoutButton;
     private final JButton printButton;
     private final JTextArea receiptArea;
-    private Runnable onCheckoutListener;
+    private transient Runnable onCheckoutListener;
 
     public CartPanel() {
         setLayout(new BorderLayout(5, 5));

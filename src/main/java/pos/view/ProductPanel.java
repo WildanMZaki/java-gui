@@ -18,8 +18,8 @@ public class ProductPanel extends JPanel {
     private final JLabel selectedLabel;
     private final JTextField qtyField;
     private final JButton addButton;
-    private final List<Product> products;
-    private BiConsumer<Product, Integer> onAddToCartListener;
+    private final transient List<Product> products;
+    private transient BiConsumer<Product, Integer> onAddToCartListener;
 
     public ProductPanel() {
         setLayout(new BorderLayout(5, 5));
