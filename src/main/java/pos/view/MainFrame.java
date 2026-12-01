@@ -34,7 +34,7 @@ public class MainFrame extends JFrame {
         });
 
         cartPanel.setOnCheckoutListener(() -> {
-            if (cart.isEmpty() == true) {
+            if (cart.isEmpty()) {
                 JOptionPane.showMessageDialog(
                         this,
                         "Keranjang masih kosong! Silakan tambahkan produk terlebih dahulu.",

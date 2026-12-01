@@ -12,6 +12,8 @@ import java.awt.*;
 import java.awt.print.PrinterException;
 
 public class CartPanel extends JPanel {
+    private static final String FONT_FAMILY = "SansSerif";
+
     private final JTable table;
     private final DefaultTableModel tableModel;
     private final JLabel totalLabel;
@@ -58,11 +60,11 @@ public class CartPanel extends JPanel {
         summaryPanel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         totalLabel = new JLabel("Total: Rp0,00");
-        totalLabel.setFont(new Font("SansSerif", Font.BOLD, 15));
+        totalLabel.setFont(new Font(FONT_FAMILY, Font.BOLD, 15));
         totalLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         pointsLabel = new JLabel("Points: 0");
-        pointsLabel.setFont(new Font("SansSerif", Font.PLAIN, 12));
+        pointsLabel.setFont(new Font(FONT_FAMILY, Font.PLAIN, 12));
         pointsLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         checkoutButton = new JButton("Checkout");
@@ -87,7 +89,7 @@ public class CartPanel extends JPanel {
         receiptPanel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         JLabel strukLabel = new JLabel("Struk:");
-        strukLabel.setFont(new Font("SansSerif", Font.BOLD, 12));
+        strukLabel.setFont(new Font(FONT_FAMILY, Font.BOLD, 12));
         receiptArea = new JTextArea(8, 30);
         receiptArea.setEditable(false);
         receiptArea.setFont(new Font(Font.MONOSPACED, Font.PLAIN, 11));
@@ -151,7 +153,7 @@ public class CartPanel extends JPanel {
 
         try {
             boolean complete = receiptArea.print();
-            if (complete == true) {
+            if (complete) {
                 JOptionPane.showMessageDialog(
                         this,
                         "Pencetakan berhasil dikirim ke printer.",
