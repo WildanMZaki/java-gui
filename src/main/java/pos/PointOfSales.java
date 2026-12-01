@@ -11,7 +11,7 @@ public class PointOfSales {
         } catch (Exception e) {
         }
 
-        System.out.println("POIN Off-Sales started");
+        System.out.println("Starting POIN Off-Sales...");
 
         SwingUtilities.invokeLater(() -> {
             MainFrame frame = new MainFrame();
