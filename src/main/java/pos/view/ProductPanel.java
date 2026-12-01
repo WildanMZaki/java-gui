@@ -121,9 +121,8 @@ public class ProductPanel extends JPanel {
             return;
         }
 
-        String qtyText = qtyField.getText();
-        qtyText.trim();
-        if (qtyText == "" || qtyText.trim().isEmpty()) {
+        String qtyText = qtyField.getText().trim();
+        if (qtyText.isEmpty()) {
             JOptionPane.showMessageDialog(
                     this,
                     "Jumlah (Qty) harus berupa bilangan bulat positif!",
@@ -136,7 +135,7 @@ public class ProductPanel extends JPanel {
 
         int quantity;
         try {
-            quantity = Integer.parseInt(qtyText.trim());
+            quantity = Integer.parseInt(qtyText);
             if (quantity <= 0) {
                 throw new NumberFormatException();
             }
